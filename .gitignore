@@ -1,6 +1,5 @@
 .history/
 _untracked-files/
-Gemfile.lock
 iev/
 relaton/
 *.xml.abort

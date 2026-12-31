@@ -72,7 +72,7 @@
 
 * [[[Guide_ISO_35_2006,Guide ISO 35:2006]]], _Matériaux de référence -- Principes généraux et statistiques pour la cer-tification_ (disponible en anglais seulement)
 
-* [[[,]]]_Guide pour l'expression de l'incertitude de mesure (GUM)_, BIPM, CEI, FICC, ISO, OIML, UICPA, UIPPA, 1993 amendé en 1995
+* [[[JCGM_100,nofetch(JCGM 100)]]], _Guide pour l'expression de l'incertitude de mesure (GUM)_, BIPM, CEI, FICC, ISO, OIML, UICPA, UIPPA, 1993 amendé en 1995
 
 * [[[JCGM_101_2008,JCGM 101:2008]]], _Evaluation of measurement data -- Supplement 1 to the "Guide to the expression of uncertainty in measurement" -- Propagation of distributions using a Monte Carlo method_
 
